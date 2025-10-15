@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header{
+
+background-color: #1d2a44;
+color: white;
+padding: 25px 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+.navbar{
+ display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.right{
+  right: 1000px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.left{
+   list-style: none;
+  display: flex;
+  gap: 30px;
+    
+}
+.left a{
+    color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+.left a:hover{
+     color: #04a678;
+}
+.down{
+     height: 100vh;
+  background-image: url(pexels-ella-olsson-572949-1640770.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 70px;
+}
+.overlay{
+    color: white;
+    text-align: center;
+}
+h2{
+   font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7); 
+}
+.search{
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:#1d2a44; 
+  padding: 12px 20px;
+  border-radius: 30px;
+  width: 350px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+.search button i{
+    font-size: 18px; 
+}
+
+.search input{ 
+    flex: 1;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+
+}
+ 

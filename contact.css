@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contact{
+width: 100%;
+height: 100%;
+  padding: 50px 20px;
+  background: #fff;
+  text-align: center;
+}
+h2{
+font-size: 2.5rem;
+  font-weight: bold;
+  color: #1d2a44;
+  margin-bottom: 10px;
+}
+.contact-container{
+   display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto; 
+}
+.box{
+flex: 1;
+min-width: 300px;
+padding: 30px;
+color: white;
+border-radius: 10px;
+ background: #2f4666;
+ text-align: left;
+ box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+ 
+ 
+}
+h3{
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+.box label{
+margin-bottom: 5px;
+font-size: 14px;
+font-weight: bold;
+display: block;
+}
+.box input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+.box textarea{
+    min-height: 120px;
+    resize: none;
+}
+.box button{
+    background:#1d2a44;
+    color: white;
+    padding: 10px 20px ;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: backround 0.3s ease;
+}
+.box button:hover{
+  background: #0d1726;
+}
+.contact-info{
+   flex: 1;
+  min-width: 250px;
+  background: #1d2a44;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+.contact-info h4{
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+.contact-info p{
+   font-size: 14px;
+  margin-bottom: 15px;
+}
+.info-box {
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.contact-info .info-box i {
+  font-size: 18px;
+  margin-right: 10px;
+  color: #06d6a0;
+}
+.contact-info a {
+  color: #06d6a0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.contact-info a:hover {
+  color: #04a678;
+}
+.footer {
+  background: #1d2a44;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+.footer nav a {
+  color: #06d6a0;
+  margin: 0 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer nav a:hover {
+  color: #04a678;
+}
+
+.footer p {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.social-links {
+  gap: 15px;
+}
+
+.social-links a {
+  color: #06d6a0;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  color: #04a678;
+}

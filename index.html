@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diamond Flavour</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="right">
+        <h1>DIAMOND FLAVOUR</h1>
+      </div>
+      <div class="left">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="down">
+    <div class="overlay">
+      <h2>Find A Recipe</h2>
+      <div class="search">
+        <input type="text" id="searchInput" placeholder="What do you want to eat?" />
+        <i class="fa fa-search" id="searchBtn"></i>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const searchBtn = document.getElementById("searchBtn");
+    const searchInput = document.getElementById("searchInput");
+
+    function triggerSearch() {
+      const query = searchInput.value.trim();
+      if (query) {
+        // Add active class
+        searchBtn.classList.add("active");
+        setTimeout(() => searchBtn.classList.remove("active"), 300);
+
+        // Redirect to results page
+        window.location.href = `results.html?search=${encodeURIComponent(query)}`;
+      }
+    }
+
+    searchBtn.addEventListener("click", triggerSearch);
+
+    searchInput.addEventListener("keyup", (e) => {
+      if (e.key === "Enter") {
+        triggerSearch();
+      }
+    });
+  </script>
+  <button onclick="login()">Login with Google</button>
+<button onclick="logout()">Logout</button>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      padding: 20px;
+    }
+    .recipe-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .recipe-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 15px;
+    }
+    .recipe-card img {
+      width: 500px;
+      border-radius: 8px;
+    }
+    .recipe-card h2 {
+      margin: 10px 0 5px;
+      font-size: 1.2rem;
+    }
+    .recipe-card p {
+      color: #555;
+    }
+    video {
+      width: 500px;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+    .views {
+  font-size: 13px;
+  color: #888;
+  margin-top: 5px;
+}
+
+/* Comments section */
+.comments {
+  margin-top: 15px;
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+.comments h4 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+.comments ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.comments li {
+  font-size: 13px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Like button */
+.like-btn {
+  background: #f1f1f1;
+  border: none;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.like-btn:hover {
+  background: #e0e0e0;
+}
+
+/* Add comment input */
+.comments input[type="text"] {
+  width: calc(100% - 70px);
+  padding: 6px 10px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+
+.add-comment-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-comment-btn:hover {
+  background: #0056b3;
+}
+/* Like section for video */
+.like-section {
+  margin: 8px 0;
+}
+
+.video-like-btn {
+  background: #ff4757;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.video-like-btn:hover {
+  background: #e84118;
+}

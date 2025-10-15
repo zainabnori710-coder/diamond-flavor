@@ -1,0 +1,153 @@
+[
+  {
+    "name": "Spaghetti Carbonara",
+    "image": "img1.jpg",
+    "video": "vid1 (2).mp4",
+    "title": "Classic Italian Pasta",
+    "description": "A creamy Italian pasta dish made with eggs, cheese, pancetta, and pepper.",
+    "views": 22883,
+     "likes": 0,
+     "comments": [
+        {
+          "user": "leo",
+          "text": "love it!",
+          "likes": 344
+        },
+        {
+          "user": "Fro",
+          "text": "Highly recommend.",
+          "likes": 266
+        }
+      ]
+  },
+  {
+    "name": "Chicken Biryani",
+    "image": "img2.jpg",
+    "video": "vid2 (2).mp4",
+    "title": "Flavorful Rice Dish",
+    "description": "A fragrant South Asian rice dish cooked with spiced chicken, saffron, and herbs.",
+    "views": 83332,
+     "likes": 0,
+     "comments": [
+        {
+          "user": "melisa",
+          "text": "amazing!",
+          "likes": 889
+        },
+        {
+          "user": "melo",
+          "text": "spicy.",
+          "likes": 544
+        }
+      ]
+  },
+  {
+    "name": "Sushi Platter",
+    "image": "img3.jfif",
+    "video": "vid3.mp4",
+    "title": "Japanese Delicacy",
+    "description": "An assortment of fresh sushi rolls and nigiri made with rice, fish, and vegetables.",
+    "views": 73884,
+     "likes": 0,
+     "comments": [
+        {
+          "user": "brive",
+          "text": "Delicious!",
+          "likes": 1000
+        },
+        {
+          "user": "emily",
+          "text": "Highly recommend.",
+          "likes": 450
+        }
+      ]
+  },
+  {
+    "name": "Tacos al Pastor",
+    "image": "img4.jpg",
+    "video": "vid4.mp4",
+    "title": "Mexican Street Food",
+    "description": "Delicious tacos filled with marinated pork, pineapple, onions, and cilantro.",
+    "views": 64646,
+     "likes": 0,
+   "comments": [
+        {
+          "user": "Foodie123",
+          "text": "This recipe brought back memories . Delicious!",
+          "likes": 532
+        },
+        {
+          "user": "Sara_A",
+          "text": "Tried it and it came out amazing. Highly recommend.",
+          "likes": 287
+        }
+      ]
+  },
+  {
+    "name": "Chocolate Lava Cake",
+    "image": "mg5.jfif",
+    "video": "vid5.mp4",
+    "title": "Decadent Dessert",
+    "description": "A rich chocolate cake with a gooey molten center, best served warm with ice cream.",
+    "views": 856214,
+     "likes": 0,
+     "comments": [
+        {
+          "user": "david",
+          "text": "tasty.",
+          "likes": 198
+        },
+        {
+          "user": "lily",
+          "text": "love it",
+          "likes": 341
+        }
+      ]
+    
+  },
+
+    {
+      "name": "Qabli Pulao",
+      "title": "Traditional Afghani Qabli Pulao",
+      "description": "Qabli Pulao, also known as Kabuli Pulao, is Afghanistan's national dish made with basmati rice, tender lamb or beef, carrots, and raisins. It is a festive dish with a perfect balance of sweet and savory flavors.",
+      "image": "img6.jfif",
+      "video": "vid6.mp4",
+      "views": 1245032,
+       "likes": 0,
+       "comments": [
+        {
+          "user": "jeo",
+          "text": "it looks delicious.",
+          "likes": 173
+        },
+        {
+          "user": "rua",
+          "text": "Simple to follow recipe. My family loved it!",
+          "likes": 334
+        }
+      ]
+    },
+    {
+      "name": "Qabli Pulao (Chicken Variation)",
+      "title": "Afghani Chicken Qabli Pulao",
+      "description": "A lighter variation of Qabli Pulao using chicken instead of red meat. Layered with rice, carrots, and raisins, it is an aromatic and flavorful Afghan specialty.",
+      "image": "img7.jfif",
+      "video": "vid7.mp4",
+      "views": 856214,
+       "likes": 0,
+       "comments": [
+        {
+          "user": "Khan_Cook",
+          "text": "I usually make the lamb version, but chicken works great too.",
+          "likes": 2008
+        },
+        {
+          "user": "Laila92",
+          "text": "Simple to follow recipe. My family loved it!",
+          "likes": 566
+        }
+      ]
+    }
+  ]
+
+

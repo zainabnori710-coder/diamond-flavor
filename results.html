@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Results</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1>Recipe Results</h1>
+      <a href="index.html">🔍 New Search</a>
+    </nav>
+  </header>
+
+  <body>
+  <div id="recipes" class="recipe-container"></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+  <!-- Firebase App -->
+<script type="module">
+  // Import Firebase SDKs
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+  import { getFirestore, collection, getDocs, addDoc, updateDoc, doc, increment, arrayUnion } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+  import { getAuth, signInWithPopup, GoogleAuthProvider, signOut } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+
+  // Your Firebase config
+  const firebaseConfig = {
+    apiKey: "AIzaSyBM4LMhqJ8UvEbAuqnrGiprzaOJF7B9k3Y",
+    authDomain: "diamond-flavor.firebaseapp.com",
+    projectId: "diamond-flavor",
+    storageBucket: "diamond-flavor.firebasestorage.app",
+    messagingSenderId: "107188775383",
+    appId: "1:107188775383:web:db2c7f4d364737e6914392",
+    measurementId: "G-G6MEVFL82N"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  const auth = getAuth(app);
+
+  // Make db and auth available globally
+  window.db = db;
+  window.auth = auth;
+  window.GoogleAuthProvider = GoogleAuthProvider;
+  window.signInWithPopup = signInWithPopup;
+  window.signOut = signOut;
+  window.collection = collection;
+  window.getDocs = getDocs;
+  window.addDoc = addDoc;
+  window.updateDoc = updateDoc;
+  window.doc = doc;
+  window.increment = increment;
+  window.arrayUnion = arrayUnion;
+</script>
+
+</body>
+</html>
